@@ -163,8 +163,9 @@ final class RestInvocationHandler implements InvocationHandler {
                 // as ResourceIfaceScanner#join already does when joining a resource class's
                 // path with its method's path.
                 final List<String> baseSegments = uriBuilder.getPathSegments();
-                if (!baseSegments.isEmpty() && baseSegments.get(baseSegments.size() - 1).isEmpty()) {
-                    baseSegments.remove(baseSegments.size() - 1);
+                final int lastBaseSegment = baseSegments.size() - 1;
+                if (lastBaseSegment >= 0 && baseSegments.get(lastBaseSegment).isEmpty()) {
+                    baseSegments.remove(lastBaseSegment);
                 }
                 baseSegments.addAll(pathSegments);
                 uriBuilder.setPathSegments(baseSegments);
