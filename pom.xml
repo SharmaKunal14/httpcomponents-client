@@ -274,6 +274,7 @@
     </dependencies>
   </dependencyManagement>
 
+  <!-- Keep the native reactor module list authoritative for build and test inputs. -->
   <modules>
     <module>httpclient5-bom</module>
     <module>httpclient5</module>
