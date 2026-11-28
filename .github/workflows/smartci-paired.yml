@@ -37,7 +37,7 @@ jobs:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
         with:
           repository: SharmaKunal14/smart-ci
-          ref: 6e4bd33aae92a085210c2264128a25d3723f6691
+          ref: 79b95be60484e3ed908773e64b4c3d294239d17c
           path: tool
           persist-credentials: false
       - uses: actions/setup-java@03ad4de0992f5dab5e18fcb136590ce7c4a0ac95
